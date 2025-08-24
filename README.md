@@ -7,4 +7,3 @@ Steps:
 4. `python scripts/ingest.py`
 5. `uvicorn app.main:app --reload --port 8000`
 6. `committed these changes into mahendralearnings repo`
-7.`uvicorn app.main:app --reload --port 8000`
